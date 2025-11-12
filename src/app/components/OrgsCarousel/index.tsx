@@ -14,7 +14,7 @@ const orgs = [
     },
     {
         name: "Zarns",
-        image: "https://media.licdn.com/dms/image/v2/D4D0BAQEk6pMRn8Aq0w/company-logo_200_200/company-logo_200_200/0/1692223791275/medicinaftc_logo?e=1758153600&v=beta&t=G58-9SRDQKjc5QQ9t9vYMfFj6ICmCA49tvBVSu02tMU"
+        image: "https://media.licdn.com/dms/image/v2/D4D0BAQEk6pMRn8Aq0w/company-logo_200_200/company-logo_200_200/0/1692223791275/medicinaftc_logo?e=2147483647&v=beta&t=UHhg4-PxgMHX4S0iUYW_6XVbVCmEIpCz-w9FeASQ3AM"
     },
     {
         name: "Cosems BA",
@@ -22,7 +22,7 @@ const orgs = [
     },
     {
         name: "Axess Digital",
-        image: "https://media.licdn.com/dms/image/v2/C4D0BAQH3D0S9b1VnKw/company-logo_200_200/company-logo_200_200/0/1661423517375/axess_digital_logo?e=1758153600&v=beta&t=hhyoECzs_dFbvLsyzL99u4duVw7EkFKalVV6vESnkuo"
+        image: "https://www.axessgroup.com/wp-content/uploads/2022/07/axess_digital_logo.png"
     },
     {
         name: "Santa Group",

@@ -1,0 +1,27 @@
+{
+  "home": {
+    "title": "Transformando ideias em\nexperiências digitais impactantes",
+    "subtitle": "Sou {name}, transformando suas ideias em realidade com\ncriatividade e colaboração.",
+    "name": "Ícaro Borges",
+    "contactButton": "Fale comigo",
+    "viewMore": "Ver mais",
+    "orgsTitle": "Organizações com as quais trabalhei",
+    "about": {
+      "title": "Criando software excepcional\nsem quebrar o porquinho",
+      "description": "Software de qualidade está ao seu alcance. Não importa o tamanho do\nseu projeto, podemos transformar sua visão em realidade. Vamos\ncolaborar para criar soluções que atendam às suas necessidades\ne superem suas expectativas."
+    },
+    "experience": {
+      "title": "E quanto à minha\nexperiência profissional?"
+    },
+    "contact": {
+      "title": "Entre em contato",
+      "name": "Nome",
+      "email": "Email",
+      "message": "Mensagem",
+      "send": "Enviar",
+      "sending": "Enviando...",
+      "success": "Mensagem enviada com sucesso!",
+      "error": "Erro ao enviar mensagem. Tente novamente."
+    }
+  }
+}

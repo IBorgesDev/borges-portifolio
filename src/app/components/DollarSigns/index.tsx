@@ -51,7 +51,10 @@ export default function DollarSigns() {
               }}
             >
               <div className="absolute inset-0 bg-white opacity-5 rounded-full blur-xl" />
-              <p className={`clash-display text-white relative z-10`} style={{ fontSize: sign.size }}>
+              <p
+                className="text-white relative z-10 font-bold"
+                style={{ fontSize: sign.size }}
+              >
                 $
               </p>
             </motion.div>

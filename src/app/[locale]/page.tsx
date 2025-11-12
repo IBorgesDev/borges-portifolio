@@ -1,30 +1,33 @@
 "use client"
 
-import Stars from "./components/Stars";
-import BloomBackground from "./components/BloomBackground";
-import GradientTitle from "./components/GradientTitle";
-import GradientText from "./components/GradientText";
-import GradientButton from "./components/GradientButton";
-import ViewMoreLink from "./components/ViewMoreLink";
-import FadeIn from "./components/FadeIn";
-import ParallaxSection from "./components/ParallaxSection";
-import Section from './components/Section';
-import Heading from './components/Heading';
-import Paragraph from './components/Paragraph';
-import GradientDivider from "./components/GradientDivider";
-import ProjectsSlider, { Project } from "./components/ProjectsSlider";
-import DollarSigns from "./components/DollarSigns";
-import ContactForm from "./components/ContactForm";
+import Stars from "../components/Stars";
+import BloomBackground from "../components/BloomBackground";
+import GradientTitle from "../components/GradientTitle";
+import GradientText from "../components/GradientText";
+import GradientButton from "../components/GradientButton";
+import ViewMoreLink from "../components/ViewMoreLink";
+import FadeIn from "../components/FadeIn";
+import ParallaxSection from "../components/ParallaxSection";
+import Section from '../components/Section';
+import Heading from '../components/Heading';
+import Paragraph from '../components/Paragraph';
+import GradientDivider from "../components/GradientDivider";
+import ProjectsSlider, { Project } from "../components/ProjectsSlider";
+import DollarSigns from "../components/DollarSigns";
+import ContactForm from "../components/ContactForm";
 import { useState } from "react";
-import Modal from "./components/Modal";
-import ProjectCard from "./components/ProjectsSlider/ProjectCard";
+import Modal from "../components/Modal";
+import ProjectCard from "../components/ProjectsSlider/ProjectCard";
 import { FaGithub, FaLinkedin } from 'react-icons/fa';
-import HeaderIcons from "./components/HeaderIcons";
+import HeaderIcons from "../components/HeaderIcons";
 import { Carousel, CarouselItem } from "@/components/ui/carousel";
-import OrgsCarousel from "./components/OrgsCarousel";
+import OrgsCarousel from "../components/OrgsCarousel";
+import LanguageSwitcher from "../components/LanguageSwitcher";
+import { useTranslations } from 'next-intl';
 
 export default function Home() {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+  const t = useTranslations('home');
 
   const handleProjectClick = (project: Project) => {
     setSelectedProject(project);
@@ -35,21 +38,36 @@ export default function Home() {
       <BloomBackground />
       <Stars numOfStars={150} />
       <main className="min-h-screen flex flex-col justify-center items-center relative z-10">
+        <div className="absolute top-8 right-8 z-50">
+          <LanguageSwitcher />
+        </div>
         <HeaderIcons/>
         <GradientTitle>
-          Transforming ideas into impactful
-          <br />digital experiences
+          {t('title').split('\n').map((line, i) => (
+            <span key={i}>
+              {line}
+              {i === 0 && <br />}
+            </span>
+          ))}
         </GradientTitle>
         <FadeIn duration={2.5}>
           <GradientText className="mt-6">
-            I&apos;m <span className="text-white font-semibold">Ícaro Borges</span>, turning your ideas into reality with
-            <br />
-            creativity and collaboration.
+            {t('subtitle', { name: t('name') }).split('\n').map((line, i) => {
+              const parts = line.split(t('name'));
+              return (
+                <span key={i}>
+                  {parts[0]}
+                  {parts.length > 1 && <span className="text-white font-semibold">{t('name')}</span>}
+                  {parts[1]}
+                  {i === 0 && <br />}
+                </span>
+              );
+            })}
           </GradientText>
         </FadeIn>
         <FadeIn duration={1}>
           <GradientButton
-            content="Contact me"
+            content={t('contactButton')}
             onClick={() => {
               const contactSection = document.getElementById("contact-section");
               if (contactSection) {
@@ -66,7 +84,7 @@ export default function Home() {
         </FadeIn>
         <Section id="orgs-section" className="flex flex-col gap-8  px-8 md:px-0">
           <GradientTitle>
-            Organizations I&apos;ve worked with
+            {t('orgsTitle')}
           </GradientTitle>
           <OrgsCarousel />
         </Section>
@@ -78,22 +96,32 @@ export default function Home() {
             <Heading
               level={2}
               className="leading-tight">
-              Crafting exceptional software <br/>
-              without breaking the piggy
+              {t('about.title').split('\n').map((line, i) => (
+                <span key={i}>
+                  {line}
+                  {i === 0 && <br />}
+                </span>
+              ))}
             </Heading>
             <Paragraph className="text-xl bg-clip-text text-transparent bg-gradient-to-r from-[#A3A3A3] to-[#71717A] leading-relaxed">
-              Quality software is within your reach. No matter the size of <br/>
-              your project, we can turn your vision into reality. Let&apos;s <br/>
-              collaborate to create solutions that meet your needs <br/>
-              and exceed your expectations.
+              {t('about.description').split('\n').map((line, i) => (
+                <span key={i}>
+                  {line}
+                  {i < t('about.description').split('\n').length - 1 && <br />}
+                </span>
+              ))}
             </Paragraph>
           </div>
           <DollarSigns />
         </Section>
         <Section id="services-section" className="flex flex-col gap-8 mt-48 px-8 md:px-0">
           <Heading level={2} className="py-1">
-            What about my <br/>
-            professional experience?
+            {t('experience.title').split('\n').map((line, i) => (
+              <span key={i}>
+                {line}
+                {i === 0 && <br />}
+              </span>
+            ))}
           </Heading>
           <ProjectsSlider
             onClick={handleProjectClick}
@@ -104,7 +132,7 @@ export default function Home() {
         </Section>
         <Section id="contact-section" className="flex flex-col items-center gap-8 mt-12">
           <Heading level={2} className="py-1">
-            Get in touch
+            {t('contact.title')}
           </Heading>
           <ContactForm />
         </Section>

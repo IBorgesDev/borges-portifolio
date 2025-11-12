@@ -1,0 +1,27 @@
+{
+  "home": {
+    "title": "Transforming ideas into impactful\ndigital experiences",
+    "subtitle": "I'm {name}, turning your ideas into reality with\ncreativity and collaboration.",
+    "name": "Ícaro Borges",
+    "contactButton": "Contact me",
+    "viewMore": "View more",
+    "orgsTitle": "Organizations I've worked with",
+    "about": {
+      "title": "Crafting exceptional software\nwithout breaking the piggy",
+      "description": "Quality software is within your reach. No matter the size of\nyour project, we can turn your vision into reality. Let's\ncollaborate to create solutions that meet your needs\nand exceed your expectations."
+    },
+    "experience": {
+      "title": "What about my\nprofessional experience?"
+    },
+    "contact": {
+      "title": "Get in touch",
+      "name": "Name",
+      "email": "Email",
+      "message": "Message",
+      "send": "Send",
+      "sending": "Sending...",
+      "success": "Message sent successfully!",
+      "error": "Error sending message. Please try again."
+    }
+  }
+}
