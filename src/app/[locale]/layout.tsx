@@ -21,8 +21,8 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Ícaro Borges - Portfolio",
-  description: "Portfolio of Ícaro Borges, a software engineer with a passion for creating great products.",
+  title: "Icarus™ — Software Engineering Team",
+  description: "Icarus is a software engineering team led by Ícaro Borges, building high-scale digital products and Roblox experiences through its Imaginus division.",
 };
 
 export function generateStaticParams() {

@@ -10,6 +10,16 @@ const config: Config = {
   theme: {
   	extend: {
   		colors: {
+  			icarus: {
+  				bg: 'var(--icarus-bg)',
+  				surface: 'var(--icarus-surface)',
+  				blue: 'var(--icarus-blue)',
+  				bright: 'var(--icarus-blue-bright)',
+  				deep: 'var(--icarus-blue-deep)',
+  				text: 'var(--icarus-text)',
+  				muted: 'var(--icarus-muted)',
+  				line: 'var(--icarus-line)'
+  			},
   			background: 'hsl(var(--background))',
   			foreground: 'hsl(var(--foreground))',
   			card: {

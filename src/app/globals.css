@@ -1,26 +1,28 @@
 @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import url('https://api.fontshare.com/v2/css?f[]=clash-display@700&display=swap');
 
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
 
-@font-face {
-  font-family: 'ClashDisplay-Bold';
-  src: url('https://abeeventos.s3.sa-east-1.amazonaws.com/clashfont/ClashDisplay-Bold.woff2') format('woff2'),
-       url('https://abeeventos.s3.sa-east-1.amazonaws.com/clashfont/ClashDisplay-Bold.woff') format('woff'),
-       url('https://abeeventos.s3.sa-east-1.amazonaws.com/clashfont/ClashDisplay-Bold.ttf') format('truetype');
-       font-weight: 700;
-       font-display: swap;
-       font-style: normal;
+:root {
+  --icarus-bg: #0A0A13;
+  --icarus-surface: #10101C;
+  --icarus-blue: #2B3BF2;
+  --icarus-blue-bright: #5163FF;
+  --icarus-blue-deep: #1B22A8;
+  --icarus-text: #F4F4F6;
+  --icarus-muted: #8A8A96;
+  --icarus-line: rgba(244, 244, 246, 0.08);
 }
 
-
 * {
-  font-family: 'Inter', monospace;
+  font-family: 'Inter', sans-serif;
 }
 
 body {
-  background-color: #09090B;
+  background-color: var(--icarus-bg);
+  color: var(--icarus-text);
 }
 
 html, body {
@@ -28,13 +30,104 @@ html, body {
   overflow-x: hidden;
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 .clash-display {
-  font-family: 'ClashDisplay-Bold' !important;
+  font-family: 'Clash Display', 'Inter', sans-serif !important;
   font-weight: 700;
+}
+
+/* Engineering chrome: monospace UI labels (clock, coords, nav) */
+.chrome-mono {
+  font-family: var(--font-geist-mono), 'SFMono-Regular', Menlo, monospace !important;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
 }
 
 .perspective-1000 {
   perspective: 1000px;
+}
+
+/* Halftone dot field, haoqi-style */
+.halftone {
+  background-image: radial-gradient(circle, rgba(81, 99, 255, 0.35) 1px, transparent 1.2px);
+  background-size: 14px 14px;
+}
+
+.halftone-fade {
+  -webkit-mask-image: radial-gradient(ellipse at center, black 30%, transparent 72%);
+  mask-image: radial-gradient(ellipse at center, black 30%, transparent 72%);
+}
+
+/* Full-section hairline grid overlay */
+.grid-lines {
+  background-image:
+    linear-gradient(to right, var(--icarus-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--icarus-line) 1px, transparent 1px);
+  background-size: 120px 120px;
+}
+
+.text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px rgba(244, 244, 246, 0.35);
+}
+
+.blue-glow {
+  box-shadow: 0 0 80px 10px rgba(43, 59, 242, 0.35);
+}
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+.animate-marquee {
+  animation: marquee 30s linear infinite;
+}
+
+/* Slow drift of the halftone dot field */
+@keyframes halftone-drift {
+  from { background-position: 0 0; }
+  to { background-position: 140px 140px; }
+}
+
+.halftone-drift {
+  animation: halftone-drift 18s linear infinite;
+}
+
+/* Floating ambient glow orbs */
+@keyframes float-orb {
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  33% { transform: translate(60px, -40px) scale(1.15); }
+  66% { transform: translate(-40px, 30px) scale(0.9); }
+}
+
+.glow-orb {
+  position: absolute;
+  border-radius: 9999px;
+  pointer-events: none;
+  filter: blur(60px);
+  background: radial-gradient(circle, rgba(43, 59, 242, 0.35) 0%, transparent 70%);
+  animation: float-orb 14s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .halftone-drift, .glow-orb, .animate-marquee {
+    animation: none;
+  }
+}
+
+@keyframes glitch-flicker {
+  0%, 92%, 100% { opacity: 1; transform: translateX(0); }
+  93% { opacity: 0.6; transform: translateX(2px); }
+  95% { opacity: 1; transform: translateX(-2px); }
+  97% { opacity: 0.7; transform: translateX(1px); }
+}
+
+.glitch {
+  animation: glitch-flicker 6s infinite;
 }
 
 ::-webkit-scrollbar {
@@ -42,11 +135,14 @@ html, body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(to bottom, rgba(124, 154, 255, 0.35), rgba(9, 9, 11, 0.8));
+  background: linear-gradient(to bottom, rgba(81, 99, 255, 0.6), rgba(10, 10, 19, 0.8));
   border-radius: 10px;
 }
 
-
+::selection {
+  background: var(--icarus-blue);
+  color: white;
+}
 
 @layer base {
   :root {
@@ -104,13 +200,8 @@ html, body {
   }
 }
 
-
-
 @layer base {
   * {
     @apply border-border;
-  }
-  body {
-    @apply bg-background text-foreground;
   }
 }

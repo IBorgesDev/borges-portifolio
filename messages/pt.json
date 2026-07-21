@@ -1,27 +1,193 @@
 {
+  "nav": {
+    "work": "TRABALHOS",
+    "imaginus": "IMAGINUS",
+    "contact": "CONTATO"
+  },
   "home": {
-    "title": "Transformando ideias em\nexperiências digitais impactantes",
-    "subtitle": "Sou {name}, transformando suas ideias em realidade com\ncriatividade e colaboração.",
-    "name": "Ícaro Borges",
-    "contactButton": "Fale comigo",
-    "viewMore": "Ver mais",
-    "orgsTitle": "Organizações com as quais trabalhei",
-    "about": {
-      "title": "Criando software excepcional\nsem quebrar o porquinho",
-      "description": "Software de qualidade está ao seu alcance. Não importa o tamanho do\nseu projeto, podemos transformar sua visão em realidade. Vamos\ncolaborar para criar soluções que atendam às suas necessidades\ne superem suas expectativas."
+    "hero": {
+      "kicker": "EQUIPE DE ENGENHARIA DE SOFTWARE — BRASIL",
+      "tagline": "Somos a Icarus. Construímos produtos digitais de alta escala — de plataformas web e sistemas críticos a experiências de gaming jogadas por milhões.",
+      "cta": "FALE COM A GENTE",
+      "ctaSecondary": "VER TRABALHOS",
+      "scroll": "ROLE PARA EXPLORAR"
     },
-    "experience": {
-      "title": "E quanto à minha\nexperiência profissional?"
+    "stats": {
+      "users": { "value": "4M+", "label": "USUÁRIOS MENSAIS ALCANÇADOS" },
+      "orgs": { "value": "9+", "label": "ORGANIZAÇÕES ATENDIDAS" },
+      "projects": { "value": "15+", "label": "PROJETOS ENTREGUES" },
+      "teams": { "value": "2", "label": "DIVISÕES — ICARUS & IMAGINUS" }
+    },
+    "impact": {
+      "kicker": "MISSÃO ATUAL — OPERAÇÃO GLOBAL DE GAMING",
+      "metricLabel": "MAIS DE 4 MILHÕES DE USUÁRIOS POR MÊS, CONSECUTIVOS",
+      "description": "Hoje nosso time integra a operação de uma holding global de gaming. Participamos da construção e da conquista de uma plataforma que recebe mais de 4 milhões de usuários mensais, mês após mês — engenharia que não pode falhar, em escala real."
+    },
+    "orgsTitle": "Organizações com as quais trabalhamos",
+    "work": {
+      "kicker": "TRABALHOS SELECIONADOS",
+      "title": "Sistemas críticos.\nEntregas reais."
+    },
+    "cases": {
+      "visit": "VISITAR PROJETO",
+      "solvum": {
+        "meta": "HEALTHTECH — INTELIGÊNCIA ARTIFICIAL MÉDICA",
+        "badge": "IA MÉDICA",
+        "title": "IA de Análise de ECG",
+        "client": "DESENVOLVIDA PARA A SOLVUM — VENTURE BUILDER PREMIADA NA UNIÃO EUROPEIA",
+        "description": "Plataforma de inteligência artificial para análise automática de eletrocardiogramas. O sistema processa exames de 12 derivações, detecta arritmias e anomalias cardíacas e entrega apoio à decisão clínica em segundos — engenharia onde precisão não é opcional.",
+        "stat1": { "value": "12", "label": "DERIVAÇÕES ANALISADAS POR EXAME" },
+        "stat2": { "value": "98%+", "label": "PRECISÃO DE DETECÇÃO DO MODELO" },
+        "stat3": { "value": "<5s", "label": "TEMPO DE ANÁLISE POR LAUDO" }
+      },
+      "articula": {
+        "meta": "INTELIGÊNCIA ARTIFICIAL — TREINAMENTO EXECUTIVO",
+        "badge": "PRODUTO IA",
+        "title": "Articula",
+        "client": "PLATAFORMA DE TREINAMENTO DE COMUNICAÇÃO DE ELITE",
+        "description": "Instrumento de precisão para comunicação executiva. Simulações hiper-realistas com IA, feedback em tempo real durante a fala e benchmarking de performance contra o top 1% global — treinamento de alto nível, mensurável e sob demanda.",
+        "stat1": { "value": "1%", "label": "BENCHMARK CONTRA O TOPO GLOBAL" },
+        "stat2": { "value": "<1s", "label": "FEEDBACK EM TEMPO REAL" },
+        "stat3": { "value": "24/7", "label": "SIMULAÇÕES SOB DEMANDA" }
+      },
+      "credentech": {
+        "meta": "EVENTOS — CREDENCIAMENTO EM ESCALA",
+        "badge": "SISTEMA CRÍTICO",
+        "title": "Credentech",
+        "client": "PLATAFORMA COMPLETA DE CREDENCIAMENTO PARA EVENTOS DE GRANDE PORTE",
+        "description": "Sistema de gestão de credenciais integrado a catracas e totens de autoatendimento. Do cadastro à liberação de acesso em tempo real, a plataforma opera em eventos onde falha não é opção — com sincronização ao vivo entre web, mobile e hardware.",
+        "stat1": { "value": "100K+", "label": "CREDENCIAIS PROCESSADAS" },
+        "stat2": { "value": "50+", "label": "EVENTOS ATENDIDOS" },
+        "stat3": { "value": "24/7", "label": "OPERAÇÃO EM TEMPO REAL" }
+      },
+      "credentotem": {
+        "meta": "EVENTOS — AUTOATENDIMENTO",
+        "badge": "HARDWARE + SOFTWARE",
+        "title": "CredenTotem",
+        "client": "TOTENS DE CREDENCIAMENTO COM IMPRESSÃO AUTOMÁTICA",
+        "description": "Totem de autoatendimento que lê QR codes, valida ingressos contra o banco de dados e imprime a identificação na hora. Elimina filas de credenciamento transformando um processo de minutos em segundos por participante.",
+        "stat1": { "value": "<10s", "label": "DO QR CODE À CREDENCIAL IMPRESSA" },
+        "stat2": { "value": "100%", "label": "AUTOATENDIMENTO SEM FILA" },
+        "stat3": { "value": "0", "label": "INTERVENÇÃO MANUAL NECESSÁRIA" }
+      },
+      "axet": {
+        "meta": "ÓLEO & GÁS — CALIBRAÇÃO INDUSTRIAL",
+        "badge": "SETOR PETROLÍFERO",
+        "title": "Axet Cal Control",
+        "client": "SISTEMA DE CALIBRAÇÃO PARA A INDÚSTRIA DE PETRÓLEO",
+        "description": "Plataforma que calibra equipamentos industriais, emite certificados, gerencia equipes e projetos — com suporte total a operação offline em campo. Construída para ambientes críticos onde conectividade não é garantida e rastreabilidade é obrigatória.",
+        "stat1": { "value": "1000+", "label": "CERTIFICADOS EMITIDOS" },
+        "stat2": { "value": "100%", "label": "OPERAÇÃO OFFLINE EM CAMPO" },
+        "stat3": { "value": "O&G", "label": "PADRÃO DA INDÚSTRIA PETROLÍFERA" }
+      },
+      "rythm": {
+        "meta": "PRODUTIVIDADE — MULTIPLATAFORMA",
+        "badge": "DESKTOP + MOBILE",
+        "title": "Rythm",
+        "client": "APP DE RITMO PESSOAL COM SINCRONIZAÇÃO CRIPTOGRAFADA",
+        "description": "Aplicativo de produtividade pessoal que roda em desktop (Tauri + Rust) e mobile, com API própria e sincronização criptografada entre dispositivos. Rotinas, pessoas e integrações em uma interface mínima que acompanha o seu ritmo.",
+        "stat1": { "value": "3", "label": "PLATAFORMAS — DESKTOP, MOBILE, API" },
+        "stat2": { "value": "E2E", "label": "SINCRONIZAÇÃO CRIPTOGRAFADA" },
+        "stat3": { "value": "RUST", "label": "NÚCLEO NATIVO COM TAURI" }
+      },
+      "airport": {
+        "meta": "AVIAÇÃO — ENGAJAMENTO DE PASSAGEIROS",
+        "badge": "AEROPORTO INTERNACIONAL",
+        "title": "Salvador Airport Quiz",
+        "client": "APLICAÇÃO OFICIAL PARA O AEROPORTO INTERNACIONAL DE SALVADOR",
+        "description": "Quiz profissional em Flutter para o Aeroporto de Salvador Bahia. Valida CPF dos participantes, acompanha pontuação e armazena resultados com segurança — operando em um dos maiores hubs de passageiros do Nordeste.",
+        "stat1": { "value": "8M+", "label": "PASSAGEIROS/ANO NO AEROPORTO" },
+        "stat2": { "value": "100%", "label": "VALIDAÇÃO DE CPF EM TEMPO REAL" },
+        "stat3": { "value": "LGPD", "label": "DADOS ARMAZENADOS COM SEGURANÇA" }
+      },
+      "abe": {
+        "meta": "EVENTOS CORPORATIVOS — PRESENÇA DIGITAL",
+        "badge": "SITE INSTITUCIONAL",
+        "title": "ABE Eventos",
+        "client": "SITE COMPLETO PARA REFERÊNCIA EM EVENTOS CORPORATIVOS",
+        "description": "Presença digital completa da ABE Eventos — home, institucional, serviços e contato. Interface rápida, responsiva e otimizada para conversão de clientes corporativos.",
+        "stat1": { "value": "90+", "label": "PERFORMANCE LIGHTHOUSE" },
+        "stat2": { "value": "100%", "label": "RESPONSIVO EM QUALQUER TELA" },
+        "stat3": { "value": "SEO", "label": "OTIMIZADO PARA BUSCA" }
+      }
+    },
+    "imaginus": {
+      "kicker": "DIVISÃO DE EXPERIÊNCIAS ROBLOX",
+      "description": "Imaginus é a nossa divisão dedicada ao desenvolvimento de experiências Roblox — mundos, mecânicas e sistemas ao vivo construídos para engajar comunidades massivas.",
+      "bannerCaption": "EXPERIÊNCIAS AO VIVO — COMUNIDADES MASSIVAS",
+      "stat1": { "value": "3M+", "label": "VISITAS ACUMULADAS NAS EXPERIÊNCIAS" },
+      "stat2": { "value": "LÍDER", "label": "DAS EXPERIÊNCIAS ROBLOX DA SANTA GROUP" },
+      "stat3": { "value": "3", "label": "MARCAS PARCEIRAS NO ECOSSISTEMA" },
+      "partnersTitle": "COM QUEM JÁ TRABALHAMOS NO ROBLOX",
+      "partners": {
+        "santa": {
+          "badge": "LIDERANÇA",
+          "name": "Santa Group",
+          "description": "Lideramos o desenvolvimento das experiências Roblox do grupo — a maior operadora independente de roleplay do mundo."
+        },
+        "level8": {
+          "badge": "PARCERIA",
+          "name": "Level8",
+          "description": "Desenvolvimento de experiências Roblox para a organização de gaming Level8."
+        },
+        "herobase": {
+          "badge": "PARCERIA",
+          "name": "Herobase",
+          "description": "Experiências Roblox para a Herobase, marca do criador Flakes Power."
+        }
+      }
     },
     "contact": {
-      "title": "Entre em contato",
+      "kicker": "VAMOS CONSTRUIR JUNTOS",
+      "title": "Monte seu projeto",
       "name": "Nome",
+      "firstName": "Nome",
+      "lastName": "Sobrenome",
+      "phone": "Telefone",
       "email": "Email",
       "message": "Mensagem",
+      "orChannels": "OU FALE DIRETO POR",
+      "choiceWizardKicker": "OPÇÃO 01 — MONTAR PROJETO",
+      "choiceWizardTitle": "Monte seu projeto",
+      "choiceWizardDescription": "Responda 3 perguntas rápidas sobre tipo, escopo e prazo — a gente já recebe o briefing pronto.",
+      "choiceDirectKicker": "OPÇÃO 02 — FALAR AGORA",
+      "choiceDirectTitle": "Falar diretamente",
+      "choiceDirectDescription": "Prefere conversar direto? Chama no WhatsApp ou manda um email.",
+      "directWhatsappDescription": "Resposta rápida — chama a gente agora mesmo.",
+      "directEmailDescription": "Preencha um formulário rápido e a gente responde por email.",
+      "emailFormTitle": "ENVIAR EMAIL",
+      "stepType": "TIPO DE PROJETO",
+      "stepScope": "ESCOPO",
+      "stepTimeline": "PRAZO",
+      "stepDetails": "SEUS DADOS",
+      "summaryLabel": "SEU PROJETO",
+      "summaryEmpty": "SELECIONE AS OPÇÕES ACIMA PARA MONTAR",
+      "selectAll": "Selecione tipo, escopo e prazo do projeto.",
+      "back": "VOLTAR",
+      "types": {
+        "roblox": "EXPERIÊNCIA ROBLOX",
+        "web": "SITE / PLATAFORMA WEB",
+        "app": "APLICATIVO MOBILE",
+        "software": "SISTEMA / SOFTWARE",
+        "ai": "IA / AUTOMAÇÃO"
+      },
+      "scopes": {
+        "mvp": "MVP — VALIDAR RÁPIDO",
+        "complete": "PRODUTO COMPLETO",
+        "scale": "SISTEMA EM ESCALA"
+      },
+      "timelines": {
+        "asap": "ASAP — O QUANTO ANTES",
+        "months": "1–3 MESES",
+        "flexible": "FLEXÍVEL / CONTÍNUO"
+      },
       "send": "Enviar",
       "sending": "Enviando...",
       "success": "Mensagem enviada com sucesso!",
       "error": "Erro ao enviar mensagem. Tente novamente."
+    },
+    "footer": {
+      "rights": "ICARUS™ — TODOS OS DIREITOS RESERVADOS"
     }
   }
 }

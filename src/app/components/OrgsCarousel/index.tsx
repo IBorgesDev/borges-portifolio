@@ -90,13 +90,13 @@ export default function OrgsCarousel() {
                   transition: { duration: 0.3 }
                 }}
               >
-                <img 
-                  src={org.image} 
-                  alt={org.name} 
-                  className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 object-contain rounded-lg"
+                <img
+                  src={org.image}
+                  alt={org.name}
+                  className="w-16 h-16 sm:w-20 sm:h-20 md:w-24 md:h-24 object-contain grayscale opacity-60 hover:grayscale-0 hover:opacity-100 transition-all duration-300"
                 />
-                <div className="flex flex-col justify-center items-center p-1 sm:p-2 text-white text-center">
-                    <p className="text-xs sm:text-sm font-medium">{org.name}</p>
+                <div className="flex flex-col justify-center items-center p-1 sm:p-2 text-center">
+                    <p className="chrome-mono text-[9px] sm:text-[10px] text-icarus-muted">{org.name}</p>
                 </div>
               </motion.div>
             </CarouselItem>

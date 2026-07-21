@@ -60,8 +60,8 @@ export default function ProjectCard({
       const techInfo = techIcons[tech] || { icon: null, bgColor: '#000000' };
       const Icon = techInfo.icon;
       return (
-        <span key={index} className="flex items-center gap-1 text-xs font-semibold px-2.5 py-0.5 rounded-full" style={{ backgroundColor: techInfo.bgColor, color: '#FFFFFF' }}>
-          {Icon && <Icon />}
+        <span key={index} className="flex items-center gap-1 text-[10px] px-2 py-0.5 border border-white/15 text-white/80">
+          {Icon && <Icon style={{ color: techInfo.bgColor }} />}
           {tech}
         </span>
       );
@@ -70,7 +70,7 @@ export default function ProjectCard({
 
   const renderTags = () => {
     return tags.map((tag, index) => (
-      <span key={index} className="bg-[#252525] text-white text-xs font-semibold px-2.5 py-0.5 rounded-full">
+      <span key={index} className="chrome-mono text-[9px] px-2 py-0.5 border border-icarus-bright/40 text-icarus-bright">
         {tag}
       </span>
     ));
@@ -118,13 +118,13 @@ export default function ProjectCard({
 
   return (
     <div className="text-white px-4 h-[500px] flex flex-col z-20 relative">
-      <h2 className="font-bold text-2xl tracking-wide">{title}</h2>
-      <p className="opacity-60 mb-4">{description}</p>
+      <h2 className="clash-display text-2xl tracking-wide">{title}</h2>
+      <p className="opacity-60 mb-4 text-sm">{description}</p>
       <div className="flex flex-wrap gap-2 mb-4">
         {renderTechTags()}
         {renderTags()}
       </div>
-      <div className="flex-grow rounded-lg border border-[#5A5A5E] overflow-hidden">
+      <div className="flex-grow border border-icarus-line overflow-hidden">
         <img
           src={imageSrc}
           alt={imageAlt}
@@ -143,18 +143,14 @@ export default function ProjectCard({
             animate="animate"
             exit="exit"
             whileHover={!disabled ? "hover" : undefined}
-            className={`w-full mt-6 py-2 flex items-center justify-center rounded-md text-center text-black font-black relative overflow-hidden ${disabled ? 'opacity-50 cursor-not-allowed' : ''}`}
+            className={`chrome-mono w-full mt-6 py-3 flex items-center justify-center text-center text-white text-xs relative overflow-hidden ${disabled ? 'opacity-50 cursor-not-allowed' : ''}`}
           >
             <span className="relative z-10">Visit Project</span>
             <motion.div
-              className="absolute inset-0"
-              style={{
-                backgroundImage: 'linear-gradient(90deg, #4a9d5f 0%, #7ceb98 22%, #4a9d5f 48%, #7ceb98 73%, #4a9d5f 100%)',
-                backgroundSize: '200% 100%',
-                filter: disabled ? 'brightness(0.7)' : 'none',
-              }}
+              className="absolute inset-0 bg-icarus-blue"
+              style={{ filter: disabled ? 'brightness(0.6)' : 'none' }}
             />
-            <div className="absolute inset-0 border border-[#F9F9F9] rounded-md opacity-20"></div>
+            <div className="absolute inset-0 border border-white/20"></div>
           </motion.a>
         ) : isActive ? (
           <motion.button
@@ -164,18 +160,12 @@ export default function ProjectCard({
             animate="animate"
             exit="exit"
             whileHover="hover"
-            className="w-full mt-6 py-2 flex items-center justify-center rounded-md text-center text-white font-black relative overflow-hidden"
+            className="chrome-mono w-full mt-6 py-3 flex items-center justify-center text-center text-white text-xs relative overflow-hidden"
             onClick={onClick}
           >
             <span className="relative z-10">view more</span>
-            <motion.div
-              className="absolute inset-0"
-              style={{
-                backgroundImage: 'linear-gradient(90deg, #005eb6 0%, #84c3ff 22%, #005eb6 48%, #005eb6 73%, #005eb6 100%)',
-                backgroundSize: '200% 100%',
-              }}
-            />
-            <div className="absolute inset-0 border border-[#F9F9F9] rounded-md opacity-20"></div>
+            <motion.div className="absolute inset-0 bg-icarus-blue" />
+            <div className="absolute inset-0 border border-white/20"></div>
           </motion.button>
         ) : (
           <motion.button
@@ -185,18 +175,12 @@ export default function ProjectCard({
             animate="animate"
             exit="exit"
             whileHover="hover"
-            className="w-full mt-6 py-2 flex items-center justify-center rounded-md text-center text-black font-black relative overflow-hidden"
+            className="chrome-mono w-full mt-6 py-3 flex items-center justify-center text-center text-white/70 text-xs relative overflow-hidden"
             onClick={onClick}
           >
             <span className="relative z-10">view more</span>
-            <motion.div
-              className="absolute inset-0"
-              style={{
-                backgroundImage: 'linear-gradient(90deg, #84c3ff 0%, #FFFFFF 22%, #005eb6 48%, #FFFFFF 73%, #005eb6 100%)',
-                backgroundSize: '200% 100%',
-              }}
-            />
-            <div className="absolute inset-0 border border-[#F9F9F9] rounded-md opacity-20"></div>
+            <motion.div className="absolute inset-0 bg-icarus-surface" />
+            <div className="absolute inset-0 border border-white/20"></div>
           </motion.button>
         )}
       </AnimatePresence>
