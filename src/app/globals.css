@@ -78,13 +78,15 @@ html {
   box-shadow: 0 0 80px 10px rgba(43, 59, 242, 0.35);
 }
 
+/* Strip content is repeated 4x (see MarqueeStrip); scrolling 25% moves exactly
+   one repetition so the loop point is seamless with no empty gap. */
 @keyframes marquee {
   from { transform: translateX(0); }
-  to { transform: translateX(-50%); }
+  to { transform: translateX(-25%); }
 }
 
 .animate-marquee {
-  animation: marquee 30s linear infinite;
+  animation: marquee 20s linear infinite;
 }
 
 /* Slow drift of the halftone dot field */

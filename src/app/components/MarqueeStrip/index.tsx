@@ -4,9 +4,14 @@ interface MarqueeStripProps {
   items: string[];
 }
 
-/** Infinite horizontal scrolling strip of mono labels separated by blue markers. */
+/**
+ * Infinite horizontal scrolling strip of mono labels separated by blue markers.
+ * Repeats the item list 4x: the marquee scrolls exactly one repetition's width
+ * (25%) per loop, so extra copies keep the strip full on wide viewports where
+ * a single duplicate would run out before the loop resets.
+ */
 export default function MarqueeStrip({ items }: MarqueeStripProps) {
-  const sequence = [...items, ...items];
+  const sequence = [...items, ...items, ...items, ...items];
 
   return (
     <div className="w-full overflow-hidden border-y border-icarus-line py-4 select-none">
